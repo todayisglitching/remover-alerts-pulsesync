@@ -1,0 +1,17 @@
+{
+    "sections": [
+        {
+            "title": "Настройки",
+            "items": [
+                {
+                    "id": "enabled",
+                    "name": "Включить удаление RED_ALERT",
+                    "description": "Автоматически удалять элементы с data-test-id=\"RED_ALERT\" с веб-страницы.",
+                    "type": "button",
+                    "bool": true,
+                    "defaultParameter": true
+                }
+            ]
+        }
+    ]
+}
