@@ -71,7 +71,7 @@ export default defineConfig(({ mode }) => {
             lib: {
                 entry: path.resolve(rootDir, 'src/main.ts'),
                 formats: ['iife'],
-                name: 'PulseSyncAddonTemplate',
+                name: 'RedAlertRemover',
                 fileName: () => 'script.js',
                 cssFileName: 'script',
             },
