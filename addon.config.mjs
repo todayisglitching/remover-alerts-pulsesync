@@ -6,7 +6,7 @@ const addonConfig = {
     version: '1.0.0',
     author: 'todayisglitching',
     type: 'script',
-    image: '',
+    image: 'Assets/icon.png',
     banner: '',
     libraryLogo: '',
     tags: ['utility', 'remover'],
